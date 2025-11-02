@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="avtivity_bg">#FFFFFFFF</color>
+    <color name="default_button_color">#4688F6</color>
+    <color name="grey_button_color">#DBDBDB</color>
+    <color name="selected_card_color">#EBEDFA</color>
+</resources>

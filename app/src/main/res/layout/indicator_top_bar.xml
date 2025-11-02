@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        >
+
+    <Button
+        style="?attr/materialIconButtonStyle"
+        android:id="@+id/back_nav_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        app:iconTint="@null"
+        android:layout_margin="10dp"
+        app:icon="@drawable/ic_black_back_arrow"
+        />
+        <ProgressBar
+            android:id="@+id/stepProgress"
+            style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+            android:layout_width="0dp"
+            android:layout_height="6dp"
+            android:progress="0"
+            android:max="100"
+            android:layout_gravity="center"
+            android:layout_weight="1"
+            android:progressDrawable="@drawable/progress_bar_drawable" />
+
+        <ImageView
+            android:id="@+id/speaker_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_margin="20dp"
+            android:src="@drawable/ic_speaker"/>
+    </LinearLayout>
+</layout>

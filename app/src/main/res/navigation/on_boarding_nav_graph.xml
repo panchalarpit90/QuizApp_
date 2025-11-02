@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph.xml"
+    app:startDestination="@id/selectLanguageFragment">
+
+    <fragment
+        android:id="@+id/selectLanguageFragment"
+        android:name="com.example.quizapp.ui.SelectLanguageFragment"
+        android:label="SelectLanguageFragment" >
+        <action
+            android:id="@+id/action_selectLanguageFragment_to_selectReasonFragment"
+            app:destination="@id/selectReasonFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/selectReasonFragment"
+        android:name="com.example.quizapp.ui.SelectReasonFragment"
+        android:label="SelectReasonFragment" >
+        <action
+            android:id="@+id/action_selectReasonFragment_to_selectLevelFragment"
+            app:destination="@id/selectLevelFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/selectLevelFragment"
+        android:name="com.example.quizapp.ui.SelectLevelFragment"
+        android:label="SelectLevelFragment" />
+</navigation>
